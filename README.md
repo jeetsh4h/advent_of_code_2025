@@ -38,3 +38,18 @@ Measures performance only for the specified problem numbers.
 Example: `python main.py -o 1 3 5` benchmarks only problems 1, 3, and 5
 
 The performance mode suppresses output and focuses purely on execution timing.
+
+## Benchmark
+```bash
+python main.py
+```
+```
+Problem 1a: 0.0014s
+Problem 1b: 0.0018s
+Problem 2a: 0.3357s
+Problem 2b: 1.3077s
+Problem 3a: 0.0019s
+Problem 3b: 0.0033s
+Problem 4a: 0.0079s
+Problem 4b: 0.0974s
+```
