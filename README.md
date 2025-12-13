@@ -54,4 +54,6 @@ Problem 4a: 0.0079s
 Problem 4b: 0.0974s
 Problem 5a: 0.0061s
 Problem 5b: 0.0006s
+Problem 6a: 0.0011s
+Problem 6b: 0.0183s
 ```
